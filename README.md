@@ -1,4 +1,4 @@
-# The World on One Day — Friday 4 December 2026
+# Friday 4 December 2026, on one page
 
 [![make.fun](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/c/news-image-20261204)
 [![rank](https://make.fun/badge/news-image-20261204/Heru1933/news-image-20261204-acct033/rank.svg)](https://make.fun/c/news-image-20261204)
@@ -6,34 +6,39 @@
 
 Bounty page: [make.fun/news-image-20261204](https://make.fun/bounty/news-image-20261204)
 
-A single-image newspaper that sums up Friday 4 December 2026 in
-42 stories.
+One picture that tries to hold a whole news day: 42 stories from
+Friday 4 December 2026, laid out as a newspaper front page.
 
-## The image
-
-`entry.png` — a 1024×1024 newspaper front page:
-
-- Masthead: "THE WORLD ON ONE DAY" — Friday 4 December 2026 —
-  42 stories · 15 drawn · 27 in brief · all times UTC.
-- **Friday in numbers** strip: 62 dead (Papua) · −6,000 US jobs ·
-  6.0% RBI repo rate · $42k Bitcoin low · 500 troops to Gaza ·
-  14m hit by the Woolworths cyberattack.
-- **Friday in UTC** timeline: 04:30 RBI · 07:22 Papua · 13:30 US jobs ·
-  18:05 Bitcoin · 20:49 Gaza.
-- **15 drawn heroes** (3 large with WHY IT MATTERS, 12 small), each
-  tagged CONFIRMED, OFFICIAL or REPORTED: Kyiv strike, Bitcoin crash,
-  Papua riots, US jobs, RBI hike, Bolton sentencing, F-16 rescue,
-  Duterte trial, Kim's return, Gaza force, Yoon sentence, Hezbollah
-  clashes, Woolworths attack, Estonia warning, Bougainville vote.
-- **Also on Friday 4 December**: 27 further stories in three columns.
-- **Where it happened**: numbered world map (pins 1–15, dots 16–42)
-  with real Natural Earth coastlines.
-
-## Run it
+## Running it
 
 ```sh
 python3 main.py
 ```
 
-`main.py` copies `entry.png` to `$MAKEFUN_OUTPUT_DIR`
-(or a temp folder when that is unset) and exits 0. Stdlib only.
+That drops a copy of `entry.png` into `$MAKEFUN_OUTPUT_DIR`
+(or a temp folder if the variable is unset) and exits 0.
+Only the standard library is involved.
+
+## What the picture shows
+
+`entry.png` is 1024×1024. Across the top, the masthead
+"THE WORLD ON ONE DAY" with the date and the count:
+42 stories, 15 of them drawn, 27 in brief, every time in UTC.
+
+Under it, a strip of six figures from the day — 62 dead in Papua,
+6,000 US jobs lost, the RBI rate at 6.0%, Bitcoin's $42k low,
+500 troops heading for Gaza, 14 million people caught in the
+Woolworths breach — then a timeline of the day in UTC
+(04:30 RBI, 07:22 Papua, 13:30 US jobs, 18:05 Bitcoin, 20:49 Gaza).
+
+The middle of the page is fifteen illustrated stories. Three are
+large, each with a WHY IT MATTERS line; twelve are small. Every one
+carries a tag — CONFIRMED, OFFICIAL or REPORTED — and a source line.
+They cover Kyiv, the Bitcoin crash, Papua, US jobs, the RBI hike,
+Bolton, the rescued F-16 pilot, Duterte, Kim's return, the Gaza
+force, Yoon, the Hezbollah clashes, Woolworths, Estonia, and the
+Bougainville vote.
+
+Below that, "ALSO ON FRIDAY 4 DECEMBER" lists 27 more stories in
+three columns, and "WHERE IT HAPPENED" plots all 42 on a world map
+(pins 1–15, dots 16–42) drawn from real Natural Earth coastlines.
